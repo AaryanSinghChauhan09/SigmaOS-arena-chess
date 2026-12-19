@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arena-chess-maintenance
-description: Maintain SigmaOS-arena-chess (system): SigmaOS integration for GNU Chess: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-arena-chess (system): SigmaOS integration for GNU Chess: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-arena-chess Maintenance & Parity Skill
