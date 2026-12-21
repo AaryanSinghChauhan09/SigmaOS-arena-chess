@@ -14,6 +14,6 @@ sigmaos-arena-chess open      # launch the application
 
 ## Design
 
-- Shell-based component manager (Omarchy-style per-app repos)
+- Shell-based component manager with per-app repos
 - Secure defaults; no secrets stored
 - Deterministic `test.sh` with isolated `$HOME`
