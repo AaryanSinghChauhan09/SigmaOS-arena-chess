@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-arena-chess` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-arena-chess` |
 | **Kebab** | `arena-chess` |
-| **Description** | SigmaOS integration for GNU Chess: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for GNU Chess: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

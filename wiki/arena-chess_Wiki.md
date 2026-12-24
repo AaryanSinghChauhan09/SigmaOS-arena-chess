@@ -1,6 +1,6 @@
 # SigmaOS-arena-chess Component Wiki
 
-SigmaOS integration for GNU Chess: package management, config deployment, and CLI helpers.
+Integration for GNU Chess: package management, config deployment, and CLI helpers.
 
 ## Overview
 
